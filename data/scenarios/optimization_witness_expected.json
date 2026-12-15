@@ -1,0 +1,39 @@
+{
+  "all_bruteforce_optimal_orders": [
+    [
+      "W1",
+      "W4",
+      "W2",
+      "W5",
+      "W3"
+    ],
+    [
+      "W1",
+      "W4",
+      "W3",
+      "W5",
+      "W2"
+    ]
+  ],
+  "expected_improvement": 220.0,
+  "fcfs_objective": 670.0,
+  "fcfs_order": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+  ],
+  "flight_count": 5,
+  "model_semantics_version": "milp-des-v2",
+  "optimal_objective": 450.0,
+  "optimal_order": [
+    "W1",
+    "W4",
+    "W3",
+    "W5",
+    "W2"
+  ],
+  "scenario_id": "optimization_witness",
+  "units": "seconds"
+}

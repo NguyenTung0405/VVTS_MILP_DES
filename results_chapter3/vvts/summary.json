@@ -1,0 +1,318 @@
+{
+  "dataset": {
+    "scenario": "vvts",
+    "role": "main observed VVTS/FR24 instance",
+    "source": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 9 2526\\ĐAMN 2\\08_VVTS_Data\\fr24_manual\\vvts_2026-06-26_1700-1830\\processed\\vvts_app_input.csv",
+    "n": 50,
+    "n_arr": 24,
+    "n_dep": 26
+  },
+  "zero_noise": {
+    "fcfs": {
+      "status": "fcfs_ok",
+      "objective": 1362.0,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 1362.0,
+          "mean": 27.24,
+          "max": 110.0,
+          "p95": 81.5
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "milp": {
+      "status": "optimal",
+      "termination_reason": "Optimal solution found",
+      "objective": 841.0,
+      "solve_time_s": 0.841,
+      "n_variables": 1997,
+      "n_constraints": 4324,
+      "pulp_status": "Optimal",
+      "solution_status": "Optimal Solution Found",
+      "cbc_result_line": "Optimal solution found",
+      "cbc_lower_bound": null,
+      "mip_gap": 0.0,
+      "time_limit_s": 60,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 841.0,
+          "mean": 16.82,
+          "max": 63.0,
+          "p95": 60.0
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "des": {
+      "fcfs": {
+        "delay": {
+          "total": 1362.0,
+          "mean": 27.24,
+          "max": 110.0,
+          "p95": 81.5
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0,
+        "n_rot_exceeds_60": 0,
+        "n_25L_overlaps": 0
+      },
+      "milp": {
+        "delay": {
+          "total": 841.0,
+          "mean": 16.82,
+          "max": 63.0,
+          "p95": 60.0
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0,
+        "n_rot_exceeds_60": 0,
+        "n_25L_overlaps": 0
+      }
+    }
+  },
+  "monte_carlo": {
+    "n_reps": 100,
+    "eta_sigma": 60.0,
+    "base_seed": 12345,
+    "aggregate": {
+      "fcfs": {
+        "delay_total_mean": 3713.12,
+        "delay_total_std": 311.91,
+        "delay_total_ci95": 61.13,
+        "delay_mean_mean": 74.26,
+        "delay_mean_std": 6.24,
+        "delay_mean_ci95": 1.22,
+        "delay_max_mean": 189.75,
+        "delay_max_std": 45.43,
+        "delay_max_ci95": 8.9,
+        "delay_p95_mean": 143.21,
+        "delay_p95_std": 17.14,
+        "delay_p95_ci95": 3.36,
+        "crossing_wait_mean_mean": 6.44,
+        "crossing_wait_mean_ci95": 0.65,
+        "crossing_wait_max_mean": 53.95,
+        "crossing_wait_max_ci95": 3.65,
+        "exceed_w_cross_total": 0,
+        "rot_exceeds_60_total": 767,
+        "overlaps_25L_total": 0
+      },
+      "milp": {
+        "delay_total_mean": 3468.91,
+        "delay_total_std": 316.15,
+        "delay_total_ci95": 61.97,
+        "delay_mean_mean": 69.38,
+        "delay_mean_std": 6.32,
+        "delay_mean_ci95": 1.24,
+        "delay_max_mean": 185.81,
+        "delay_max_std": 47.88,
+        "delay_max_ci95": 9.38,
+        "delay_p95_mean": 140.17,
+        "delay_p95_std": 18.24,
+        "delay_p95_ci95": 3.57,
+        "crossing_wait_mean_mean": 6.81,
+        "crossing_wait_mean_ci95": 0.64,
+        "crossing_wait_max_mean": 57.24,
+        "crossing_wait_max_ci95": 4.59,
+        "exceed_w_cross_total": 0,
+        "rot_exceeds_60_total": 767,
+        "overlaps_25L_total": 0
+      }
+    },
+    "paired_fcfs_minus_milp": {
+      "delay_total": {
+        "fcfs_mean": 3713.12,
+        "milp_mean": 3468.91,
+        "diff_mean": 244.21,
+        "diff_std": 195.48,
+        "diff_ci95": 38.31,
+        "reduction_pct": 6.6,
+        "milp_better_in_reps": 88
+      },
+      "delay_mean": {
+        "fcfs_mean": 74.26,
+        "milp_mean": 69.38,
+        "diff_mean": 4.88,
+        "diff_std": 3.91,
+        "diff_ci95": 0.77,
+        "reduction_pct": 6.6,
+        "milp_better_in_reps": 88
+      },
+      "delay_max": {
+        "fcfs_mean": 189.75,
+        "milp_mean": 185.81,
+        "diff_mean": 3.94,
+        "diff_std": 41.48,
+        "diff_ci95": 8.13,
+        "reduction_pct": 2.1,
+        "milp_better_in_reps": 33
+      },
+      "delay_p95": {
+        "fcfs_mean": 143.21,
+        "milp_mean": 140.17,
+        "diff_mean": 3.05,
+        "diff_std": 10.79,
+        "diff_ci95": 2.11,
+        "reduction_pct": 2.1,
+        "milp_better_in_reps": 59
+      }
+    }
+  },
+  "r5_comparison": {
+    "with_r5": {
+      "fcfs_objective": 1362.0,
+      "fcfs_status": "fcfs_ok",
+      "fcfs_violations": [],
+      "milp": {
+        "status": "optimal",
+        "termination_reason": "Optimal solution found",
+        "objective": 841.0,
+        "solve_time_s": 0.839,
+        "n_variables": 1997,
+        "n_constraints": 4324,
+        "pulp_status": "Optimal",
+        "solution_status": "Optimal Solution Found",
+        "cbc_result_line": "Optimal solution found",
+        "cbc_lower_bound": null,
+        "mip_gap": 0.0,
+        "time_limit_s": 60
+      },
+      "milp_violations": [],
+      "milp_kpis": {
+        "delay": {
+          "total": 841.0,
+          "mean": 16.82,
+          "max": 63.0,
+          "p95": 60.0
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "without_r5": {
+      "fcfs_objective": 785.0,
+      "fcfs_status": "fcfs_ok",
+      "fcfs_violations": [],
+      "milp": {
+        "status": "optimal",
+        "termination_reason": "Optimal solution found",
+        "objective": 635.0,
+        "solve_time_s": 0.294,
+        "n_variables": 1325,
+        "n_constraints": 2500,
+        "pulp_status": "Optimal",
+        "solution_status": "Optimal Solution Found",
+        "cbc_result_line": "Optimal solution found",
+        "cbc_lower_bound": null,
+        "mip_gap": 0.0,
+        "time_limit_s": 60
+      },
+      "milp_violations": [],
+      "milp_kpis": {
+        "delay": {
+          "total": 635.0,
+          "mean": 12.7,
+          "max": 45.0,
+          "p95": 45.0
+        }
+      }
+    }
+  },
+  "dmax_sweep": {
+    "240": {
+      "status": "optimal",
+      "objective": 841.0,
+      "solve_time": 0.299,
+      "mip_gap": 0.0,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 781.0,
+          "mean": 15.62,
+          "max": 63.0,
+          "p95": 60.0
+        },
+        "crossing_wait": {
+          "total": 60.0,
+          "mean": 2.5,
+          "max": 30.0,
+          "p95": 25.5
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "360": {
+      "status": "optimal",
+      "objective": 841.0,
+      "solve_time": 0.365,
+      "mip_gap": 0.0,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 841.0,
+          "mean": 16.82,
+          "max": 63.0,
+          "p95": 60.0
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "480": {
+      "status": "optimal",
+      "objective": 841.0,
+      "solve_time": 0.487,
+      "mip_gap": 0.0,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 841.0,
+          "mean": 16.82,
+          "max": 63.0,
+          "p95": 60.0
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "fcfs": {
+    "policy": "FCFS",
+    "status": "fcfs_ok",
+    "objective": 1362.0,
+    "solve_time": 0.009,
+    "infeasible_reason": null,
+    "solver_summary": null,
+    "violations": [],
+    "kpis": {
+      "delay": {
+        "total": 1362.0,
+        "mean": 27.24,
+        "max": 110.0,
+        "p95": 81.5
+      },
+      "crossing_wait": {
+        "total": 0.0,
+        "mean": 0.0,
+        "max": 0.0,
+        "p95": 0.0
+      },
+      "n_exceed_w_cross": 0
+    }
+  },
+  "milp": {
+    "policy": "MILP",
+    "status": "optimal",
+    "objective": 841.0,
+    "solve_time": 0.846,
+    "solver_summary": {
+      "status": "optimal",
+      "termination_reason": "Optimal solution found",
+      "cbc_result_line": "Optimal solution found",
+      "mip_gap": 0.0,
+      "mip_gap_text": "0.0000",
+      "n_variables": 1997,
+      "n_constraints": 4324,
+      "solve_time": 0.846,
+      "time_limit": 60
+    },
+    "violations": [],
+    "kpis": {
+      "delay": {
+        "total": 841.0,
+        "mean": 16.82,
+        "max": 63.0,
+        "p95": 60.0
+      },
+      "crossing_wait": {
+        "total": 0.0,
+        "mean": 0.0,
+        "max": 0.0,
+        "p95": 0.0
+      },
+      "n_exceed_w_cross": 0
+    }
+  },
+  "comparison": {
+    "fcfs_total_delay": 1362.0,
+    "milp_total_delay": 841.0,
+    "delay_reduction_s": 521.0,
+    "delay_reduction_pct": 38.3,
+    "fcfs_objective": 1362.0,
+    "milp_objective": 841.0,
+    "objective_reduction_pct": 38.3
+  },
+  "des_zero_noise": {
+    "fcfs": {
+      "kpis": {
+        "delay": {
+          "total": 1362.0,
+          "mean": 27.24,
+          "max": 110.0,
+          "p95": 81.5
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0,
+        "n_rot_exceeds_60": 0,
+        "n_25L_overlaps": 0
+      },
+      "overlaps": [],
+      "max_start_deviation_s": 0.0,
+      "reproduces_plan": true
+    },
+    "milp": {
+      "kpis": {
+        "delay": {
+          "total": 841.0,
+          "mean": 16.82,
+          "max": 63.0,
+          "p95": 60.0
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0,
+        "n_rot_exceeds_60": 0,
+        "n_25L_overlaps": 0
+      },
+      "overlaps": [],
+      "max_start_deviation_s": 0.0,
+      "reproduces_plan": true
+    }
+  }
+}

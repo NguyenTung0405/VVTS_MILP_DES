@@ -1,0 +1,320 @@
+{
+  "dataset": {
+    "scenario": "synthetic_stress",
+    "role": "synthetic stress test (NOT the main Chapter 4 result)",
+    "source": "seeded Poisson generator (chapter3/dataset.py)",
+    "n": 50,
+    "n_arr": 24,
+    "n_dep": 26
+  },
+  "zero_noise": {
+    "fcfs": {
+      "status": "fcfs_ok",
+      "objective": 11195.0,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 11195.0,
+          "mean": 223.9,
+          "max": 516.0,
+          "p95": 387.8
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "milp": {
+      "status": "feasible_timeout",
+      "termination_reason": "Stopped on time limit",
+      "objective": 3275.0,
+      "solve_time_s": 59.98,
+      "n_variables": 1997,
+      "n_constraints": 4324,
+      "pulp_status": "Optimal",
+      "solution_status": "Solution Found",
+      "cbc_result_line": "Stopped on time limit",
+      "cbc_lower_bound": 1692.148,
+      "mip_gap": 0.94,
+      "time_limit_s": 60,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 3027.0,
+          "mean": 60.54,
+          "max": 326.0,
+          "p95": 201.3
+        },
+        "crossing_wait": {
+          "total": 248.0,
+          "mean": 10.33,
+          "max": 75.0,
+          "p95": 51.8
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "des": {
+      "fcfs": {
+        "delay": {
+          "total": 11195.0,
+          "mean": 223.9,
+          "max": 516.0,
+          "p95": 387.8
+        },
+        "crossing_wait": {
+          "total": 0.0,
+          "mean": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "n_exceed_w_cross": 0,
+        "n_rot_exceeds_60": 0,
+        "n_25L_overlaps": 0
+      },
+      "milp": {
+        "delay": {
+          "total": 3027.0,
+          "mean": 60.54,
+          "max": 326.0,
+          "p95": 201.3
+        },
+        "crossing_wait": {
+          "total": 248.0,
+          "mean": 10.33,
+          "max": 75.0,
+          "p95": 51.8
+        },
+        "n_exceed_w_cross": 0,
+        "n_rot_exceeds_60": 0,
+        "n_25L_overlaps": 0
+      }
+    }
+  },
+  "monte_carlo": {
+    "n_reps": 100,
+    "eta_sigma": 60.0,
+    "base_seed": 12345,
+    "aggregate": {
+      "fcfs": {
+        "delay_total_mean": 12615.96,
+        "delay_total_std": 337.01,
+        "delay_total_ci95": 66.05,
+        "delay_mean_mean": 252.32,
+        "delay_mean_std": 6.74,
+        "delay_mean_ci95": 1.32,
+        "delay_max_mean": 543.03,
+        "delay_max_std": 17.68,
+        "delay_max_ci95": 3.47,
+        "delay_p95_mean": 413.72,
+        "delay_p95_std": 10.64,
+        "delay_p95_ci95": 2.09,
+        "crossing_wait_mean_mean": 3.67,
+        "crossing_wait_mean_ci95": 0.47,
+        "crossing_wait_max_mean": 54.82,
+        "crossing_wait_max_ci95": 4.22,
+        "exceed_w_cross_total": 0,
+        "rot_exceeds_60_total": 541,
+        "overlaps_25L_total": 0
+      },
+      "milp": {
+        "delay_total_mean": 6451.56,
+        "delay_total_std": 547.94,
+        "delay_total_ci95": 107.4,
+        "delay_mean_mean": 129.03,
+        "delay_mean_std": 10.96,
+        "delay_mean_ci95": 2.15,
+        "delay_max_mean": 395.55,
+        "delay_max_std": 37.03,
+        "delay_max_ci95": 7.26,
+        "delay_p95_mean": 310.08,
+        "delay_p95_std": 28.63,
+        "delay_p95_ci95": 5.61,
+        "crossing_wait_mean_mean": 27.94,
+        "crossing_wait_mean_ci95": 1.63,
+        "crossing_wait_max_mean": 114.35,
+        "crossing_wait_max_ci95": 6.77,
+        "exceed_w_cross_total": 0,
+        "rot_exceeds_60_total": 541,
+        "overlaps_25L_total": 0
+      }
+    },
+    "paired_fcfs_minus_milp": {
+      "delay_total": {
+        "fcfs_mean": 12615.96,
+        "milp_mean": 6451.56,
+        "diff_mean": 6164.4,
+        "diff_std": 635.36,
+        "diff_ci95": 124.53,
+        "reduction_pct": 48.9,
+        "milp_better_in_reps": 100
+      },
+      "delay_mean": {
+        "fcfs_mean": 252.32,
+        "milp_mean": 129.03,
+        "diff_mean": 123.29,
+        "diff_std": 12.71,
+        "diff_ci95": 2.49,
+        "reduction_pct": 48.9,
+        "milp_better_in_reps": 100
+      },
+      "delay_max": {
+        "fcfs_mean": 543.03,
+        "milp_mean": 395.55,
+        "diff_mean": 147.48,
+        "diff_std": 42.23,
+        "diff_ci95": 8.28,
+        "reduction_pct": 27.2,
+        "milp_better_in_reps": 100
+      },
+      "delay_p95": {
+        "fcfs_mean": 413.72,
+        "milp_mean": 310.08,
+        "diff_mean": 103.65,
+        "diff_std": 30.61,
+        "diff_ci95": 6.0,
+        "reduction_pct": 25.1,
+        "milp_better_in_reps": 100
+      }
+    }
+  },
+  "r5_comparison": {
+    "with_r5": {
+      "fcfs_objective": 11195.0,
+      "fcfs_status": "fcfs_ok",
+      "fcfs_violations": [],
+      "milp": {
+        "status": "feasible_timeout",
+        "termination_reason": "Stopped on time limit",
+        "objective": 3275.0,
+        "solve_time_s": 59.97,
+        "n_variables": 1997,
+        "n_constraints": 4324,
+        "pulp_status": "Optimal",
+        "solution_status": "Solution Found",
+        "cbc_result_line": "Stopped on time limit",
+        "cbc_lower_bound": 1692.148,
+        "mip_gap": 0.94,
+        "time_limit_s": 60
+      },
+      "milp_violations": [],
+      "milp_kpis": {
+        "delay": {
+          "total": 3027.0,
+          "mean": 60.54,
+          "max": 326.0,
+          "p95": 201.3
+        },
+        "crossing_wait": {
+          "total": 248.0,
+          "mean": 10.33,
+          "max": 75.0,
+          "p95": 51.8
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "without_r5": {
+      "fcfs_objective": 2930.0,
+      "fcfs_status": "fcfs_ok",
+      "fcfs_violations": [],
+      "milp": {
+        "status": "feasible_timeout",
+        "termination_reason": "Stopped on time limit",
+        "objective": 2359.0,
+        "solve_time_s": 60.071,
+        "n_variables": 1325,
+        "n_constraints": 2500,
+        "pulp_status": "Optimal",
+        "solution_status": "Solution Found",
+        "cbc_result_line": "Stopped on time limit",
+        "cbc_lower_bound": 1556.774,
+        "mip_gap": 0.52,
+        "time_limit_s": 60
+      },
+      "milp_violations": [],
+      "milp_kpis": {
+        "delay": {
+          "total": 2359.0,
+          "mean": 47.18,
+          "max": 218.0,
+          "p95": 175.0
+        }
+      }
+    },
+    "_note": "at least one solve is a timeout incumbent: the objective difference bounds the cost of R5 only loosely and must NOT be reported as the exact cost of R5"
+  },
+  "dmax_sweep": {
+    "240": {
+      "status": "feasible_timeout",
+      "objective": 3001.0,
+      "solve_time": 60.105,
+      "mip_gap": 0.73,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 2677.0,
+          "mean": 53.54,
+          "max": 209.0,
+          "p95": 170.1
+        },
+        "crossing_wait": {
+          "total": 324.0,
+          "mean": 13.5,
+          "max": 77.0,
+          "p95": 60.2
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "360": {
+      "status": "feasible_timeout",
+      "objective": 3260.0,
+      "solve_time": 60.045,
+      "mip_gap": 0.87,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 2796.0,
+          "mean": 55.92,
+          "max": 338.0,
+          "p95": 179.0
+        },
+        "crossing_wait": {
+          "total": 464.0,
+          "mean": 19.33,
+          "max": 80.0,
+          "p95": 74.0
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "480": {
+      "status": "feasible_timeout",
+      "objective": 4811.0,
+      "solve_time": 60.038,
+      "mip_gap": 1.77,
+      "violations": [],
+      "kpis": {
+        "delay": {
+          "total": 4436.0,
+          "mean": 88.72,
+          "max": 450.0,
+          "p95": 262.9
+        },
+        "crossing_wait": {
+          "total": 375.0,
+          "mean": 15.62,
+          "max": 97.0,
+          "p95": 79.2
+        },
+        "n_exceed_w_cross": 0
+      }
+    },
+    "_note": "levels solved to timeout incumbents are NOT comparable across d_max: objective differences there reflect CBC search variance, not the true effect of the delay cap"
+  }
+}

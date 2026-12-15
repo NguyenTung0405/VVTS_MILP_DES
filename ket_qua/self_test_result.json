@@ -1,0 +1,108 @@
+{
+  "checks": [
+    {
+      "name": "dataset_50_flights",
+      "ok": true,
+      "detail": "50"
+    },
+    {
+      "name": "dataset_24_arr",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "dataset_26_dep",
+      "ok": true,
+      "detail": "26"
+    },
+    {
+      "name": "fcfs_ok",
+      "ok": true,
+      "detail": "fcfs_ok"
+    },
+    {
+      "name": "fcfs_objective_1362",
+      "ok": true,
+      "detail": "1362.0"
+    },
+    {
+      "name": "fcfs_verify_empty",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "milp_optimal",
+      "ok": true,
+      "detail": "optimal"
+    },
+    {
+      "name": "milp_objective_841",
+      "ok": true,
+      "detail": "841.0"
+    },
+    {
+      "name": "milp_gap_zero",
+      "ok": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "milp_verify_empty",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "milp_model_size",
+      "ok": true,
+      "detail": "1997 vars / 4324 cons"
+    },
+    {
+      "name": "des_fcfs_no_25L_overlap",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "des_fcfs_no_w_cross_exceed",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "des_fcfs_reproduces_plan",
+      "ok": true,
+      "detail": "max dev 0.0s"
+    },
+    {
+      "name": "des_milp_no_25L_overlap",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "des_milp_no_w_cross_exceed",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "des_milp_reproduces_plan",
+      "ok": true,
+      "detail": "max dev 0.0s"
+    },
+    {
+      "name": "export_csv",
+      "ok": true,
+      "detail": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 9 2526\\ĐAMN 2\\07_MoPhong\\vvts-milp-des\\ket_qua\\self_test_lich_milp.csv"
+    },
+    {
+      "name": "export_png",
+      "ok": true,
+      "detail": "self_test_gantt.png, self_test_kpi.png"
+    }
+  ],
+  "passed": true,
+  "phase": "complete",
+  "elapsed_s": 3.532,
+  "result_path": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 9 2526\\ĐAMN 2\\07_MoPhong\\vvts-milp-des\\ket_qua\\self_test_result.json",
+  "solver": {
+    "cbc_result_line": "Optimal solution found",
+    "solve_time_s": 1.146,
+    "mip_gap": 0.0
+  }
+}

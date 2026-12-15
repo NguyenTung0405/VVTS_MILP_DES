@@ -1,0 +1,9 @@
+pulp>=2.7
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+plotly>=5.18
+simpy>=4.0
+scipy>=1.11
+streamlit>=1.30
+PySide6>=6.11

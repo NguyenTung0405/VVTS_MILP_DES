@@ -1,0 +1,6 @@
+id,recat,operation,runway,earliest,target,latest,weight
+W1,B,ARR,25R,0,0,1000,1.0
+W2,B,ARR,25R,10,10,1010,1.0
+W3,B,ARR,25R,20,20,1020,1.0
+W4,B,DEP,25L,25,25,1025,1.0
+W5,B,DEP,25L,35,35,1035,1.0

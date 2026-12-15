@@ -1,0 +1,3 @@
+﻿phuong_an,trang_thai,objective,tong_tre_s,tre_tb_s,tre_max_s,tre_p95_s,tong_cho_cat_s,cho_cat_max_s,so_vuot_w_cross,so_vi_pham_verify,thoi_gian_giai_s,mip_gap,so_bien,so_rang_buoc
+FCFS,fcfs_ok,1362.0,1362.0,27.24,110.0,81.5,0.0,0.0,0,0,0.009,,,
+MILP,optimal,841.0,841.0,16.82,63.0,60.0,0.0,0.0,0,0,0.846,0.0000,1997.0,4324.0
